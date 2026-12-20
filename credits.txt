@@ -1,0 +1,31 @@
+Alex Mylove • Воздушная почта
+
+Сайт и портфолио Алексея Малова
+https://alexmylove.site/
+
+Эфемериды Луны, планет и двух «Вояджеров»
+NASA/JPL Solar System Dynamics, Horizons
+https://ssd.jpl.nasa.gov/horizons/
+https://ssd-api.jpl.nasa.gov/doc/horizons.html
+Геометрические расстояния от центра Земли в км, ежедневные отсчёты за 2026–2030 годы
+Время между встречами, масштаб и направление полёта условны
+
+Вид с Ольхона на Шаманку и пассажирский самолёт созданы в ImageGen
+
+Визуализации планет, Луны, колец Сатурна и облачности Земли
+Solar System Scope by INOVE
+https://www.solarsystemscope.com/textures/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Для сайта уменьшено разрешение карт, выполнена конвертация в WebP.
+Освещение, атмосфера и цвет скорректированы при рендеринге в Three.js.
+
+Ориентир для геометрии «Вояджеров»
+NASA Science, Voyager Spacecraft
+https://science.nasa.gov/mission/voyager/spacecraft/
+
+Кейс PASHIN
+https://alexmylove.site/cases/pashin
+Права на фотоматериалы, использованные при создании кейса, принадлежат Art&Air.
+
+Эмбиент, пианино и звуки полёта синтезируются в браузере через Web Audio.
