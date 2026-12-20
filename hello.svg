@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="745" viewBox="0 0 888 745">
+  <rect width="888" height="745" rx="32" fill="#fcf9eb"/>
+  <g font-family="Arial, sans-serif" font-size="76" font-weight="bold" letter-spacing="-4">
+    <g transform="translate(48 67) rotate(-5 310 96)">
+      <path d="M92 0h425a92 92 0 0 1 0 184H122l-89 38 18-47A92 92 0 0 1 92 0" fill="#202327"/>
+      <text x="54" y="118" fill="white">Есть идея!</text>
+      <path fill="#b9f400" d="M520 31l11 42 39-21-26 35 42 12-44 4 19 39-35-27-15 41-3-45-39 17 30-34-41-15 45-2-19-40 33 30z"/>
+    </g>
+    <g transform="translate(129 322) rotate(4 360 95)">
+      <path d="M90 0h540a90 90 0 0 1 42 170l19 49-97-39H90A90 90 0 0 1 90 0" fill="#b9f400"/>
+      <text x="52" y="116" fill="#202327">Расскажите</text>
+      <g transform="translate(608 90) rotate(-17)" stroke="#202327" fill="none" stroke-width="7">
+        <circle r="57"/><path d="M-31 6a32 32 0 0 0 62 0"/>
+        <path d="M-15-23v14m29-14v14" stroke-width="10" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g fill="#202327" transform="translate(57 539)">
+      <rect width="243" height="137" rx="69"/>
+      <g fill="#fff"><circle cx="69" cy="68" r="15"/><circle cx="121" cy="68" r="15"/><circle cx="173" cy="68" r="15"/></g>
+    </g>
+  </g>
+</svg>
